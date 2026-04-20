@@ -1,0 +1,321 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="taiwanhost.com — 台灣 Discord Bot 與網站託管 | Discord Bot & Website Hosting in Taiwan">
+  <Navbar />
+
+  <main class="pt-14">
+    <!-- Hero -->
+    <section class="relative overflow-hidden grid-bg">
+      <div class="absolute inset-0 bg-gradient-to-b from-[var(--color-red)]/[0.03] via-transparent to-transparent"></div>
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[var(--color-red)]/[0.02] rounded-full blur-[120px]"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 pt-20 pb-24 sm:pt-28 sm:pb-32 lg:pt-32 lg:pb-36">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="animate-fade-up inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--color-mint)]/20 bg-[var(--color-mint)]/[0.06] text-[var(--color-mint)] text-xs font-mono mb-10">
+            <span class="w-1.5 h-1.5 bg-[var(--color-mint)] rounded-full" style="animation: pulse-dot 2s ease-in-out infinite;"></span>
+            <span data-lang="zh">ONLINE — 台灣自營 · HiNet 100/40 Mbps</span>
+            <span data-lang="en">ONLINE — Self-hosted in Taiwan · HiNet 100/40 Mbps</span>
+          </div>
+
+          <h1 class="animate-fade-up delay-1 font-display text-4xl sm:text-5xl lg:text-[4.5rem] font-extrabold tracking-tight leading-[1.1] text-[var(--color-text)]">
+            <span data-lang="zh">台灣自營<span class="relative inline-block"><span class="text-gradient-red">小主機</span><span class="absolute -bottom-1 left-0 w-full h-1 bg-[var(--color-red)] rounded-full"></span></span>託管</span>
+            <span data-lang="en">Self-hosted in <span class="relative inline-block"><span class="text-gradient-red">Taiwan</span><span class="absolute -bottom-1 left-0 w-full h-1 bg-[var(--color-red)] rounded-full"></span></span></span>
+          </h1>
+          <p class="animate-fade-up delay-2 mt-4 font-display text-lg sm:text-xl text-[var(--color-text-secondary)] font-light tracking-wide">
+            <span data-lang="zh">Discord Bot · 小型網站 · 台灣本地</span>
+            <span data-lang="en">Discord Bots · Small Sites · Hosted in Taiwan</span>
+          </p>
+
+          <p class="animate-fade-up delay-3 mt-8 text-[var(--color-text-secondary)] max-w-xl mx-auto leading-relaxed text-sm sm:text-base">
+            <span data-lang="zh">跑 Discord Bot 或小網站，不想用海外機器？我這裡有台灣的機器，延遲低、價格實在。也可以代租 Vultr 伺服器。</span>
+            <span data-lang="en">Need a Discord bot or small site hosted in Taiwan? Low latency, fair pricing. Can also help you rent Vultr servers.</span>
+          </p>
+
+          <div class="animate-fade-up delay-4 mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="/pricing" class="group inline-flex items-center gap-2 px-7 py-3 bg-[var(--color-red)] hover:brightness-110 text-white font-display font-semibold rounded-md transition-all glow-red">
+              <span data-lang="zh">查看方案</span>
+              <span data-lang="en">View Plans</span>
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+            </a>
+            <a href="/about" class="inline-flex items-center gap-2 px-7 py-3 border border-[var(--color-border)] hover:border-[var(--color-border-light)] hover:bg-white/[0.02] text-[var(--color-text)] font-display font-medium rounded-md transition-all text-sm">
+              <span data-lang="zh">了解更多</span>
+              <span data-lang="en">Learn More</span>
+            </a>
+          </div>
+
+          <div class="animate-fade-up delay-5 mt-16 grid grid-cols-2 sm:grid-cols-4 gap-6 sm:gap-8 border-t border-[var(--color-border)] pt-8">
+            <div class="text-center">
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-[var(--color-text)]">100<span class="text-[var(--color-red)]">/40</span></div>
+              <div class="text-xs text-[var(--color-text-muted)] mt-1.5 font-mono uppercase tracking-wider">
+                <span data-lang="zh">Mbps HiNet</span>
+                <span data-lang="en">Mbps HiNet</span>
+              </div>
+            </div>
+            <div class="text-center">
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-[var(--color-text)]">&lt;5<span class="text-[var(--color-mint)]">ms</span></div>
+              <div class="text-xs text-[var(--color-text-muted)] mt-1.5 font-mono uppercase tracking-wider">
+                <span data-lang="zh">島內延遲</span>
+                <span data-lang="en">Domestic Latency</span>
+              </div>
+            </div>
+            <div class="text-center">
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-[var(--color-text)]">NT$49<span class="text-[var(--color-text-muted)] text-sm">起</span></div>
+              <div class="text-xs text-[var(--color-text-muted)] mt-1.5 font-mono uppercase tracking-wider">
+                <span data-lang="zh">月費</span>
+                <span data-lang="en">/month</span>
+              </div>
+            </div>
+            <div class="text-center">
+              <div class="font-mono text-2xl sm:text-3xl font-bold text-[var(--color-text)]">🇹🇼</div>
+              <div class="text-xs text-[var(--color-text-muted)] mt-1.5 font-mono uppercase tracking-wider">
+                <span data-lang="zh">台灣在地</span>
+                <span data-lang="en">Local Taiwan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-24 bg-[var(--color-bg)]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="reveal text-center mb-16">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] text-xs font-mono uppercase tracking-wider mb-4">
+            Services
+          </div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">適合<span class="text-gradient-red">這些用途</span></span>
+            <span data-lang="en">What We <span class="text-gradient-red">Host</span></span>
+          </h2>
+        </div>
+
+        <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-5xl mx-auto">
+          <!-- Discord Bot -->
+          <a href="/discord-bot-hosting" class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors block">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z" /></svg>
+            </div>
+            <h3 class="font-display font-semibold text-white text-lg">
+              <span data-lang="zh">Discord Bot</span>
+              <span data-lang="en">Discord Bot</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)] leading-relaxed">
+              <span data-lang="zh">24/7 運行你的 Discord Bot。台灣本地延遲低，訊息反應快。支援 Node.js、Python、Java。</span>
+              <span data-lang="en">24/7 Discord bot hosting. Low latency from Taiwan. Supports Node.js, Python, Java & more.</span>
+            </p>
+            <div class="mt-3 px-2 py-1 rounded bg-[var(--color-surface)] border border-[var(--color-border)] inline-flex items-center gap-1.5">
+              <svg class="w-3 h-3 text-[var(--color-mint)]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              <span class="text-[11px] font-mono text-[var(--color-text-muted)]"><span class="text-[var(--color-mint)]">*.taiwanhost.org</span> <span data-lang="zh">子域名</span><span data-lang="en">subdomain</span></span>
+            </div>
+            <div class="mt-3 text-[11px] font-mono text-[var(--color-red)] group-hover:underline">
+              <span data-lang="zh">查看支援框架 →</span>
+              <span data-lang="en">View supported frameworks →</span>
+            </div>
+          </a>
+
+          <!-- Small Website -->
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582" /></svg>
+            </div>
+            <h3 class="font-display font-semibold text-white text-lg">
+              <span data-lang="zh">小型網站</span>
+              <span data-lang="en">Small Website</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)] leading-relaxed">
+              <span data-lang="zh">個人部落格、作品集、小專案。Nginx 反代 + SSL，綁定域名。不適合高流量。</span>
+              <span data-lang="en">Personal blogs, portfolios, small projects. Nginx + SSL, custom domains. Not for high-traffic.</span>
+            </p>
+            <div class="mt-3 px-2 py-1 rounded bg-[var(--color-surface)] border border-[var(--color-border)] inline-flex items-center gap-1.5">
+              <svg class="w-3 h-3 text-[var(--color-mint)]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+              <span class="text-[11px] font-mono text-[var(--color-text-muted)]"><span class="text-[var(--color-mint)]">*.usergeneratedcontent.org</span> / <span class="text-[var(--color-mint)]">*.taiwanhost.org</span></span>
+            </div>
+          </div>
+
+          <!-- Vultr Proxy -->
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.751 4.5 4.5 0 00-7.004 2.59A4.492 4.492 0 002.25 15z" /></svg>
+            </div>
+            <div class="flex items-center gap-2">
+              <h3 class="font-display font-semibold text-white text-lg">
+                <span data-lang="zh">代租 Vultr</span>
+                <span data-lang="en">Vultr Proxy</span>
+              </h3>
+              <span class="px-1.5 py-0.5 text-[10px] font-mono font-bold bg-[var(--color-amber-dim)] border border-[var(--color-amber)]/30 text-[var(--color-amber)] rounded">NEW</span>
+            </div>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)] leading-relaxed">
+              <span data-lang="zh">需要更大規模？我幫你代租 Vultr 伺服器，幫你設定、管理，省去自己搞的麻煩。</span>
+              <span data-lang="en">Need more power? I can rent and manage Vultr servers for you. Setup and management included.</span>
+            </p>
+            <div class="mt-3 px-2 py-1 rounded bg-[var(--color-surface)] border border-[var(--color-border)] inline-flex items-center gap-1.5">
+              <svg class="w-3 h-3 text-[var(--color-amber)]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17l-5.1-5.1a1 1 0 01.71-1.71h3.59V4a1 1 0 012 0v4.36h3.59a1 1 0 01.7 1.71l-5.1 5.1a1 1 0 01-1.4 0z" /></svg>
+              <span class="text-[11px] font-mono text-[var(--color-text-muted)]">
+                <span data-lang="zh">需要更多資源？</span>
+                <span data-lang="en">Need more resources?</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal mt-8 p-5 rounded-xl bg-[var(--color-amber-dim)] border border-[var(--color-amber)]/20 max-w-5xl mx-auto">
+          <div class="flex items-start gap-3">
+            <svg class="w-5 h-5 text-[var(--color-amber)] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" /></svg>
+            <div>
+              <p class="text-sm text-[var(--color-text)] font-display font-medium">
+                <span data-lang="zh">誠實說明</span>
+                <span data-lang="en">Honest Note</span>
+              </p>
+              <p class="text-xs text-[var(--color-text-secondary)] mt-1 leading-relaxed">
+                <span data-lang="zh">這是家裡跑的小型自營主機。資源有限，不保證 SLA，適合個人專案和小型 Bot。也可以幫你代租 Vultr 獨立伺服器。大型需求請找大型雲端商。</span>
+                <span data-lang="en">Self-hosted at home. Limited resources, no SLA. Best for personal projects and small bots. I can also help you rent Vultr servers. For enterprise needs, consider large cloud providers.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Supported Frameworks -->
+    <section class="py-16 bg-[var(--color-bg)]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="reveal text-center mb-10">
+          <a href="/discord-bot-hosting" class="group">
+            <h2 class="font-display text-2xl font-bold text-[var(--color-text)]">
+              <span data-lang="zh">支援的 <span class="text-gradient-red">Bot 框架</span></span>
+              <span data-lang="en">Supported <span class="text-gradient-red">Bot Frameworks</span></span>
+            </h2>
+            <p class="mt-2 text-[var(--color-text-muted)] text-sm font-mono group-hover:text-[var(--color-red)] transition-colors">
+              discord.js · discord.py · Nextcord · Pycord · JDA · DiscordGo · Serenity · Eris
+            </p>
+          </a>
+        </div>
+        <div class="reveal grid grid-cols-2 sm:grid-cols-4 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-4xl mx-auto">
+          <a href="/discord-bot-hosting/discord-js" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🟢</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">discord.js</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Node.js</p>
+          </a>
+          <a href="/discord-bot-hosting/discord-py" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🐍</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">discord.py</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Python</p>
+          </a>
+          <a href="/discord-bot-hosting/nextcord" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🐍</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">Nextcord</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Python</p>
+          </a>
+          <a href="/discord-bot-hosting/pycord" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🐍</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">Pycord</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Python</p>
+          </a>
+          <a href="/discord-bot-hosting/jda" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">☕</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">JDA</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Java</p>
+          </a>
+          <a href="/discord-bot-hosting/discordgo" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🔵</span>
+            <p class="font-display font-semibold text-sm text-white mt-2 group-hover:text-[var(--color-red)] transition-colors">DiscordGo</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Go</p>
+          </a>
+          <a href="/discord-bot-hosting/serenity" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🦀</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">Serenity</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Rust</p>
+          </a>
+          <a href="/discord-bot-hosting/eris" class="p-4 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors text-center group">
+            <span class="text-2xl">🟢</span>
+            <p class="font-display font-semibold text-sm text-[var(--color-text)] mt-2 group-hover:text-[var(--color-red)] transition-colors">Eris</p>
+            <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">Node.js</p>
+          </a>
+        </div>
+        <div class="reveal text-center mt-6">
+          <a href="/discord-bot-hosting" class="text-sm font-mono text-[var(--color-text-muted)] hover:text-[var(--color-red)] transition-colors">
+            <span data-lang="zh">查看所有框架 →</span>
+            <span data-lang="en">View all frameworks →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-24 relative grid-bg-dense">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="reveal text-center mb-16">
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">為什麼選 <span class="text-gradient-red">taiwanhost.com</span>？</span>
+            <span data-lang="en">Why <span class="text-gradient-red">taiwanhost.com</span>?</span>
+          </h2>
+        </div>
+
+        <div class="reveal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden">
+          {[
+            { icon: 'globe', zh: '台灣本地延遲', en: 'Low Latency', descZh: '機器在台灣，島內延遲低。Discord Bot 反應快。', descEn: 'Server in Taiwan. Fast for Discord API and local users.' },
+            { icon: 'lang', zh: '中文原生支援', en: 'Native Chinese', descZh: '中文溝通，直接 Discord 找我就好。', descEn: 'Talk to me in Chinese. DM on Discord works.' },
+            { icon: 'price', zh: '價格實在', en: 'Fair Pricing', descZh: 'NT$49 起，沒有隱藏費用，不綁約。', descEn: 'From NT$49/mo. No hidden fees. No contracts.' },
+            { icon: 'shield', zh: '資料留在台灣', en: 'Data Stays in TW', descZh: '你的資料在台灣的機器上，不送出國。', descEn: 'Data stays on machines in Taiwan. Not shipped overseas.' },
+            { icon: 'simple', zh: '簡單好用', en: 'Simple Setup', descZh: '告訴我要跑什麼，我幫你開。不用自己搞 Docker。', descEn: 'Tell me what to run, I set it up. No need to manage Docker yourself.' },
+            { icon: 'honest', zh: '誠實透明', en: 'Honest & Transparent', descZh: '家裡機器就是家裡機器，不裝大。不適合也老實說。', descEn: "It's a home server. I'll tell you that. If it's not a fit, I'll say so." },
+          ].map((feature) => (
+            <div class="p-6 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+              <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+                {feature.icon === 'globe' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582" /></svg>}
+                {feature.icon === 'lang' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M12 3v1.5m0 7.5v1.5m-6.75-3h1.5m9 0h1.5m-13.5 6.75h1.5m9 0h1.5M4.5 8.1l1.05.6m12.9 7.8l1.05.6M4.5 16.2l1.05-.6m12.9-7.8l1.05-.6" /></svg>}
+                {feature.icon === 'price' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.242 0l.879.659" /></svg>}
+                {feature.icon === 'shield' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>}
+                {feature.icon === 'simple' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>}
+                {feature.icon === 'honest' && <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 13.5h7.5a2.25 2.25 0 002.25-2.25V6a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6v5.25m0 0H2.25m2.25 0v5.5a2.25 2.25 0 002.25 2.25h1.5a2.25 2.25 0 002.25-2.25v-5.5" /></svg>}
+              </div>
+              <h3 class="font-display font-semibold text-white">
+                <span data-lang="zh">{feature.zh}</span>
+                <span data-lang="en">{feature.en}</span>
+              </h3>
+              <p class="mt-3 text-sm text-[var(--color-text-secondary)]">
+                <span data-lang="zh">{feature.descZh}</span>
+                <span data-lang="en">{feature.descEn}</span>
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24 bg-[var(--color-bg)]">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="reveal p-10 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[var(--color-red)] to-transparent"></div>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">想試試？</span>
+            <span data-lang="en">Ready to Start?</span>
+          </h2>
+          <p class="text-[var(--color-text-secondary)] mt-4 text-sm">
+            <span data-lang="zh">聯絡我，告訴我你想跑什麼，我看看怎麼幫你安排。</span>
+            <span data-lang="en">Tell me what you want to run and I will figure something out for you.</span>
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="/pricing" class="group inline-flex items-center gap-2 px-8 py-3 bg-[var(--color-red)] hover:brightness-110 text-white font-display font-semibold rounded-md transition-all glow-red">
+              <span data-lang="zh">查看方案</span>
+              <span data-lang="en">View Plans</span>
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+            </a>
+            <a href="/contact" class="inline-flex items-center gap-2 px-8 py-3 border border-[var(--color-border)] hover:border-[var(--color-border-light)] text-[var(--color-text-secondary)] hover:text-[var(--color-text)] font-display font-medium rounded-md transition-all text-sm">
+              <span data-lang="zh">直接聯絡</span>
+              <span data-lang="en">Contact Me</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

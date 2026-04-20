@@ -1,0 +1,215 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="關於 — taiwanhost.com | About — taiwanhost.com">
+  <Navbar />
+
+  <main class="pt-14">
+    <section class="py-24 relative overflow-hidden grid-bg">
+      <div class="absolute inset-0 bg-gradient-to-b from-[var(--color-red)]/[0.03] via-transparent to-transparent"></div>
+      <div class="relative max-w-4xl mx-auto px-6 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] text-xs font-mono uppercase tracking-wider mb-6">
+          About
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-[var(--color-text)] leading-tight">
+          <span data-lang="zh">一個人，<span class="text-gradient-red">一台機器</span></span>
+          <span data-lang="en">One Person, <span class="text-gradient-red">One Server</span></span>
+        </h1>
+        <p class="mt-6 text-[var(--color-text-secondary)] leading-relaxed max-w-2xl mx-auto text-sm">
+          <span data-lang="zh">taiwanhost.com 是一個人的小 project。我用自己的機器在家裡跑，用 HiNet 100/40 Mbps 的網路，專門幫人託管 Discord Bot 跟小型網站。</span>
+          <span data-lang="en">taiwanhost.com is a one-person project. I run my own servers at home on HiNet 100/40 Mbps, hosting Discord bots and small websites for people who want something in Taiwan.</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="py-24 bg-[var(--color-bg)]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="reveal text-center mb-16">
+          <h2 class="font-display text-2xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">實話實說</span>
+            <span data-lang="en">Honest Specs</span>
+          </h2>
+          <p class="text-[var(--color-text-muted)] text-sm mt-2">
+            <span data-lang="zh">這就是實際的狀況，不多說</span>
+            <span data-lang="en">This is exactly how it is</span>
+          </p>
+        </div>
+
+        <div class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-4xl mx-auto">
+          <div class="p-6 bg-[var(--color-surface)] text-center hover:bg-[var(--color-surface-raised)] transition-colors">
+            <p class="text-xs text-[var(--color-text-muted)] font-mono uppercase tracking-wider">
+              <span data-lang="zh">網路</span>
+              <span data-lang="en">Network</span>
+            </p>
+            <p class="font-mono text-2xl font-bold text-[var(--color-text)] mt-2">100/40<span class="text-sm text-[var(--color-text-muted)]"> Mbps</span></p>
+            <p class="text-xs text-[var(--color-text-muted)] mt-1">HiNet <span data-lang="zh">光纖</span><span data-lang="en">Fiber</span></p>
+          </div>
+          <div class="p-6 bg-[var(--color-surface)] text-center hover:bg-[var(--color-surface-raised)] transition-colors">
+            <p class="text-xs text-[var(--color-text-muted)] font-mono uppercase tracking-wider">
+              <span data-lang="zh">位置</span>
+              <span data-lang="en">Location</span>
+            </p>
+            <p class="font-display text-2xl font-bold text-[var(--color-text)] mt-2">&#x1F1F9;&#x1F1FC; <span data-lang="zh">台灣</span><span data-lang="en">Taiwan</span></p>
+            <p class="text-xs text-[var(--color-text-muted)] mt-1">
+              <span data-lang="zh">家裡</span>
+              <span data-lang="en">Home setup</span>
+            </p>
+          </div>
+          <div class="p-6 bg-[var(--color-surface)] text-center hover:bg-[var(--color-surface-raised)] transition-colors">
+            <p class="text-xs text-[var(--color-text-muted)] font-mono uppercase tracking-wider">
+              <span data-lang="zh">專長</span>
+              <span data-lang="en">Best For</span>
+            </p>
+            <p class="font-mono text-2xl font-bold text-[var(--color-text)] mt-2">Discord<br/><span class="text-sm">Bot</span></p>
+            <p class="text-xs text-[var(--color-text-muted)] mt-1">
+              <span data-lang="zh">& 小型網站</span>
+              <span data-lang="en">& Small sites</span>
+            </p>
+          </div>
+          <div class="p-6 bg-[var(--color-surface)] text-center hover:bg-[var(--color-surface-raised)] transition-colors">
+            <p class="text-xs text-[var(--color-text-muted)] font-mono uppercase tracking-wider">SLA</p>
+            <p class="font-mono text-2xl font-bold text-[var(--color-text)] mt-2">None</p>
+            <p class="text-xs text-[var(--color-text-muted)] mt-1">
+              <span data-lang="zh">盡力而為</span>
+              <span data-lang="en">Try my best</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 max-w-3xl mx-auto">
+          <div class="p-5 rounded-xl bg-[var(--color-amber-dim)] border border-[var(--color-amber)]/20">
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-[var(--color-amber)] shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" /></svg>
+              <div>
+                <p class="text-sm text-[var(--color-text)] font-display font-medium">
+                  <span data-lang="zh">家裡跑的小主機</span>
+                  <span data-lang="en">Home Server, Not Data Center</span>
+                </p>
+                <p class="text-xs text-[var(--color-text-secondary)] mt-1 leading-relaxed">
+                  <span data-lang="zh">這不是資料中心，是我家的機器。有時候會停電、網路會斷、我會需要重開機。我盡力維持穩定，但如果你需要 99.99% SLA，這裡不適合你。</span>
+                  <span data-lang="en">This is not a data center — it&#39;s my home server. Power outages happen, network goes down sometimes, I need to reboot. I try to keep it stable, but if you need 99.99% SLA, this isn&#39;t for you.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 relative grid-bg">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="reveal text-center mb-16">
+          <h2 class="font-display text-2xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">為什麼選 <span class="text-gradient-red">taiwanhost.com</span>？</span>
+            <span data-lang="en">Why <span class="text-gradient-red">taiwanhost.com</span>?</span>
+          </h2>
+        </div>
+        <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-3xl mx-auto">
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <h3 class="font-display font-semibold text-[var(--color-text)]">
+              <span data-lang="zh">台灣本地</span>
+              <span data-lang="en">Local to Taiwan</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">機器在台灣，你的 Discord Bot 或網站連台灣用戶就是快。</span>
+              <span data-lang="en">Server in Taiwan. Your bot or site is fast for Taiwan users.</span>
+            </p>
+          </div>
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <h3 class="font-display font-semibold text-[var(--color-text)]">
+              <span data-lang="zh">誠實透明</span>
+              <span data-lang="en">Honest & Transparent</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">家裡機器就是家裡機器，不裝大。好處壞處都跟你說清楚。</span>
+              <span data-lang="en">It&#39;s a home server. I tell you the good and the bad upfront.</span>
+            </p>
+          </div>
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <h3 class="font-display font-semibold text-[var(--color-text)]">
+              <span data-lang="zh">直接溝通</span>
+              <span data-lang="en">Direct Communication</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">你直接跟我講，不是客服系統。問題我盡快處理。</span>
+              <span data-lang="en">Talk to me directly, not a support ticket system. I handle issues fast.</span>
+            </p>
+          </div>
+          <div class="p-7 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors">
+            <h3 class="font-display font-semibold text-[var(--color-text)]">
+              <span data-lang="zh">價格簡單</span>
+              <span data-lang="en">Simple Pricing</span>
+            </h3>
+            <p class="mt-3 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">NT$49 起，沒有隱藏費用，不綁約。就這樣。</span>
+              <span data-lang="en">From NT$49/mo. No hidden fees. No contracts. That&#39;s it.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-[var(--color-bg)]">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="reveal text-center mb-16">
+          <h2 class="font-display text-2xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">到目前為止</span>
+            <span data-lang="en">So Far</span>
+          </h2>
+        </div>
+        <div class="space-y-0">
+          {[
+            { year: '2024', titleZh: '開始', titleEn: 'Started', descZh: '在家裡架機器，開始幫朋友跑 Bot', descEn: 'Set up a home server, started hosting bots for friends' },
+            { year: '2024', titleZh: '開放服務', titleEn: 'Open for Service', descZh: '決定開放給更多人使用', descEn: 'Decided to open it up for more people' },
+            { year: '2025', titleZh: '持續運作', titleEn: 'Still Running', descZh: '穩穩地跑著，持續改善中', descEn: 'Running steadily, continuing to improve' },
+          ].map((m, i) => (
+            <div class="reveal flex gap-6 group">
+              <div class="flex flex-col items-center">
+                <div class:list={['w-10 h-10 rounded-md flex items-center justify-center font-mono text-xs font-bold shrink-0', i === 2 ? 'bg-[var(--color-red)] text-white' : 'bg-[var(--color-surface)] border border-[var(--color-border)] text-[var(--color-text)]']}>
+                  {m.year}
+                </div>
+                {i < 2 && <div class="w-px flex-1 bg-[var(--color-border)] group-hover:bg-[var(--color-red)]/30 transition-colors"></div>}
+              </div>
+              <div class="pb-8">
+                <h3 class="font-display font-semibold text-[var(--color-text)]">
+                  <span data-lang="zh">{m.titleZh}</span>
+                  <span data-lang="en">{m.titleEn}</span>
+                </h3>
+                <p class="mt-1 text-sm text-[var(--color-text-secondary)]">
+                  <span data-lang="zh">{m.descZh}</span>
+                  <span data-lang="en">{m.descEn}</span>
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 grid-bg-dense">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="reveal p-10 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[var(--color-red)] to-transparent"></div>
+          <h2 class="font-display text-2xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">想聊聊？</span>
+            <span data-lang="en">Let&#39;s Talk</span>
+          </h2>
+          <p class="mt-3 text-[var(--color-text-secondary)] text-sm">
+            <span data-lang="zh">不確定適不適合？直接問我就好。</span>
+            <span data-lang="en">Not sure if it fits? Just ask me directly.</span>
+          </p>
+          <a href="/contact" class="mt-6 inline-flex items-center gap-2 px-7 py-3 bg-[var(--color-red)] hover:brightness-110 text-white font-display font-semibold rounded-md transition-all glow-red">
+            <span data-lang="zh">聯絡我</span>
+            <span data-lang="en">Contact Me</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

@@ -1,0 +1,157 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+import { botFrameworks } from '../../data/bot-frameworks';
+---
+
+<Layout title="Discord Bot 託管 — taiwanhost.com | Discord Bot Hosting in Taiwan" description="在台灣託管你的 Discord Bot。支援 discord.js、discord.py、Nextcord、Pycord、JDA、DiscordGo、Serenity、Eris。低延遲、台灣本地。">
+  <Navbar />
+
+  <main class="pt-14">
+    <section class="py-20 text-center grid-bg relative">
+      <div class="absolute inset-0 bg-gradient-to-b from-[var(--color-red)]/[0.03] via-transparent to-transparent"></div>
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[var(--color-red)]/[0.02] rounded-full blur-[120px]"></div>
+      <div class="relative max-w-4xl mx-auto px-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] text-xs font-mono uppercase tracking-wider mb-6">
+          Discord Bot Hosting
+        </div>
+        <h1 class="font-display text-4xl sm:text-5xl font-bold text-[var(--color-text)]">
+          <span data-lang="zh">Discord Bot <span class="text-gradient-red">台灣託管</span></span>
+          <span data-lang="en">Discord Bot <span class="text-gradient-red">Hosting in Taiwan</span></span>
+        </h1>
+        <p class="mt-4 text-[var(--color-text-secondary)] max-w-2xl mx-auto text-sm">
+          <span data-lang="zh">支援所有主流 Discord Bot 框架，台灣本地低延遲，NT$49 起。附贈 *.taiwanhost.org 子域名。</span>
+          <span data-lang="en">All major Discord bot frameworks supported. Low latency from Taiwan, starting at NT$49/mo. Free *.taiwanhost.org subdomain.</span>
+        </p>
+        <div class="mt-8 flex items-center justify-center gap-4 flex-wrap">
+          <a href="/pricing" class="group inline-flex items-center gap-2 px-7 py-3 bg-[var(--color-red)] hover:brightness-110 text-white font-display font-semibold rounded-md transition-all glow-red">
+            <span data-lang="zh">查看方案</span>
+            <span data-lang="en">View Plans</span>
+            <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+          </a>
+          <a href="/contact" class="inline-flex items-center gap-2 px-7 py-3 border border-[var(--color-border)] hover:border-[var(--color-border-light)] text-[var(--color-text-secondary)] hover:text-[var(--color-text)] font-display font-medium rounded-md transition-all text-sm">
+            <span data-lang="zh">直接聯絡</span>
+            <span data-lang="en">Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-[var(--color-bg)]">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">選擇你的 <span class="text-gradient-red">框架</span></span>
+            <span data-lang="en">Choose Your <span class="text-gradient-red">Framework</span></span>
+          </h2>
+          <p class="mt-3 text-[var(--color-text-secondary)] text-sm">
+            <span data-lang="zh">我支援以下 Discord Bot 框架，點進去看詳細資訊</span>
+            <span data-lang="en">I support the following Discord bot frameworks. Click to learn more.</span>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-5xl mx-auto">
+          {botFrameworks.map((fw) => (
+            <a href={`/discord-bot-hosting/${fw.slug}`} class="p-6 bg-[var(--color-surface)] hover:bg-[var(--color-surface-raised)] transition-colors group">
+              <div class="flex items-center gap-2 mb-3">
+                <span class="text-xl">{fw.languageIcon}</span>
+                <div>
+                  <h3 class="font-display font-semibold text-white text-sm group-hover:text-[var(--color-red)] transition-colors">{fw.name}</h3>
+                  <p class="text-[10px] font-mono text-[var(--color-text-muted)] uppercase tracking-wider">{fw.language}</p>
+                </div>
+              </div>
+              <p class="text-xs text-[var(--color-text-secondary)] leading-relaxed line-clamp-3">
+                <span data-lang="zh">{fw.taglineZh}</span>
+                <span data-lang="en">{fw.taglineEn}</span>
+              </p>
+              <div class="mt-3 flex items-center justify-between">
+                <span class="font-mono text-xs text-[var(--color-mint)]">NT${fw.monthlyPrice}<span class="text-[var(--color-text-muted)]">/月</span></span>
+                <span class="text-[10px] font-mono text-[var(--color-text-muted)] group-hover:text-[var(--color-red)] transition-colors">
+                  <span data-lang="zh">了解更多 →</span>
+                  <span data-lang="en">Learn more →</span>
+                </span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 relative grid-bg-dense">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-12">
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">為什麼在台灣託管 <span class="text-gradient-red">Discord Bot</span>？</span>
+            <span data-lang="en">Why Host Your <span class="text-gradient-red">Discord Bot</span> in Taiwan?</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-[var(--color-border)] rounded-xl overflow-hidden max-w-4xl mx-auto">
+          <div class="p-6 bg-[var(--color-surface)]">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+            </div>
+            <h3 class="font-display font-semibold text-white">
+              <span data-lang="zh">低延遲</span>
+              <span data-lang="en">Low Latency</span>
+            </h3>
+            <p class="mt-2 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">台灣島內延遲 &lt;5ms，Discord API 回應更快。</span>
+              <span data-lang="en">&lt;5ms domestic latency. Faster Discord API responses.</span>
+            </p>
+          </div>
+          <div class="p-6 bg-[var(--color-surface)]">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-mint-dim)] border border-[var(--color-mint)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-mint)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+            </div>
+            <h3 class="font-display font-semibold text-white">
+              <span data-lang="zh">24/7 守護</span>
+              <span data-lang="en">24/7 Watchdog</span>
+            </h3>
+            <p class="mt-2 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">程序掛了自動重啟，不用自己盯。</span>
+              <span data-lang="en">Auto-restart if your bot crashes. No manual monitoring.</span>
+            </p>
+          </div>
+          <div class="p-6 bg-[var(--color-surface)]">
+            <div class="w-10 h-10 rounded-lg bg-[var(--color-red-dim)] border border-[var(--color-red)]/20 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5 text-[var(--color-red)]" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818l.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.242 0l.879.659" /></svg>
+            </div>
+            <h3 class="font-display font-semibold text-white">
+              <span data-lang="zh">NT$49 起</span>
+              <span data-lang="en">From NT$49</span>
+            </h3>
+            <p class="mt-2 text-sm text-[var(--color-text-secondary)]">
+              <span data-lang="zh">沒有隱藏費用，不綁約，隨時停。</span>
+              <span data-lang="en">No hidden fees. No contracts. Cancel anytime.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 bg-[var(--color-bg)]">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="p-10 rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[var(--color-red)] to-transparent"></div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-[var(--color-text)]">
+            <span data-lang="zh">想在哪個框架上跑？</span>
+            <span data-lang="en">Which Framework Do You Use?</span>
+          </h2>
+          <p class="text-[var(--color-text-secondary)] mt-3 text-sm">
+            <span data-lang="zh">告訴我用什麼框架，我幫你開。</span>
+            <span data-lang="en">Tell me your framework and I will set it up.</span>
+          </p>
+          <a href="/contact" class="mt-6 inline-flex items-center gap-2 px-8 py-3 bg-[var(--color-red)] hover:brightness-110 text-white font-display font-semibold rounded-md transition-all glow-red">
+            <span data-lang="zh">聯絡我</span>
+            <span data-lang="en">Contact Me</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

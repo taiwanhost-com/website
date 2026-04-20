@@ -1,0 +1,66 @@
+---
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-[var(--color-border)] bg-[var(--color-bg)]">
+  <div class="max-w-7xl mx-auto px-6 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-4">
+        <a href="/" class="font-display font-bold text-[var(--color-text)] tracking-tight text-lg">
+          taiwanhost<span class="text-[var(--color-red)]">.com</span>
+        </a>
+        <p class="text-[var(--color-text-muted)] text-sm leading-relaxed max-w-xs mt-3">
+          台灣自營小主機託管。<br />Discord Bot、小型網站，簡單可靠。<br />
+          <span class="opacity-50">Self-hosted in Taiwan. Discord bots & small sites, simple and reliable.</span>
+        </p>
+        <div class="flex items-center gap-3 mt-4">
+          <div class="w-2 h-2 rounded-full bg-[var(--color-mint)]" style="animation: pulse-dot 2s ease-in-out infinite;"></div>
+          <span class="text-xs font-mono text-[var(--color-mint)]">SYSTEMS OPERATIONAL</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-2">
+        <h4 class="text-[var(--color-text)] font-display font-semibold text-xs mb-3 tracking-wide uppercase">服務</h4>
+        <ul class="space-y-2">
+          <li><a href="/pricing" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">Discord Bot 託管</a></li>
+          <li><a href="/pricing" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">網站託管</a></li>
+          <li><a href="/pricing" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">方案定價</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <h4 class="text-[var(--color-text)] font-display font-semibold text-xs mb-3 tracking-wide uppercase">關於</h4>
+        <ul class="space-y-2">
+          <li><a href="/about" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">關於我們</a></li>
+          <li><a href="/contact" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">聯絡我們</a></li>
+          <li><a href="#" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">服務狀態</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <h4 class="text-[var(--color-text)] font-display font-semibold text-xs mb-3 tracking-wide uppercase">支援</h4>
+        <ul class="space-y-2">
+          <li><a href="/contact" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">Discord</a></li>
+          <li><a href="/contact" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">Email</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-2">
+        <h4 class="text-[var(--color-text)] font-display font-semibold text-xs mb-3 tracking-wide uppercase">連接</h4>
+        <ul class="space-y-2">
+          <li><a href="#" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">GitHub</a></li>
+          <li><a href="#" class="text-[var(--color-text-muted)] hover:text-[var(--color-text)] text-sm transition-colors">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-[var(--color-border)] flex flex-col sm:flex-row justify-between items-center gap-4">
+      <p class="text-[var(--color-text-muted)] text-xs font-mono">
+        &copy; {year} taiwanhost.com — 自營小主機，認真做事
+      </p>
+      <p class="text-[var(--color-text-muted)]/40 text-xs font-mono">
+        HiNet · Taiwan 🇹🇼
+      </p>
+    </div>
+  </div>
+</footer>
